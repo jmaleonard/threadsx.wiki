@@ -1,0 +1,1 @@
+threadsx — MIT licensed · [Docs](https://threadsx.jmaleonard.com) · [npm](https://www.npmjs.com/package/threadsx) · [Issues](https://github.com/jmaleonard/threadsx/issues) · The canonical documentation lives on the [docs site](https://threadsx.jmaleonard.com); this wiki mirrors it for quick reference.
